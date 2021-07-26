@@ -1,3 +1,5 @@
+[Home](https://github.com/y-oota-joshu/php-beginner-code/wiki)
+
 ![【PHP超入門】POSTリクエストの使い方](https://user-images.githubusercontent.com/84372249/127002732-a48f8c54-a1fb-447d-8b42-8a6a90e71a81.jpg)
 
 
