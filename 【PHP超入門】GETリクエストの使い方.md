@@ -9,4 +9,4 @@ PHPにおける「GETリクエストの使い方」の解説となります。
 
 
 ## 利用フォルダ
-[]()
+[requestGet](https://github.com/y-oota-joshu/php-beginner-code/tree/main/requestGet) の階層にて動画のコード参照が可能です。
