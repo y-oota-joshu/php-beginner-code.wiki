@@ -10,3 +10,9 @@ PHPにおける「GETリクエストの使い方」の解説となります。
 
 ## 利用フォルダ
 [requestGet](https://github.com/y-oota-joshu/php-beginner-code/tree/main/requestGet) の階層にて動画のコード参照が可能です。
+
+
+## 2. GETデータ受け取りページの作成
+[index.php](https://github.com/y-oota-joshu/php-beginner-code/blob/main/requestGet/index.php) をPOSTデータ受け取りページとして作成します。
+
+
